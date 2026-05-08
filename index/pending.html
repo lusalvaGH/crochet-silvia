@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pago Pendiente - Crochet Silvia</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #fff8f3 0%, #f8dfe6 100%);
+      font-family: Arial, Helvetica, sans-serif;
+      padding: 20px;
+    }
+
+    .pending-container {
+      text-align: center;
+      background: #ffffff;
+      padding: 60px 40px;
+      border-radius: 24px;
+      box-shadow: 0 20px 60px rgba(92, 64, 72, 0.15);
+      max-width: 500px;
+      animation: slideUp 0.6s ease;
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .pending-icon {
+      font-size: 80px;
+      margin-bottom: 20px;
+      display: inline-block;
+      animation: spin 2s linear infinite;
+    }
+
+    h1 {
+      color: #b7848f;
+      font-size: 32px;
+      margin: 20px 0;
+      font-weight: 800;
+    }
+
+    p {
+      color: #7b6268;
+      font-size: 16px;
+      line-height: 1.6;
+      margin: 15px 0;
+    }
+
+    .info-box {
+      background: #fff1e8;
+      padding: 20px;
+      border-radius: 16px;
+      margin: 20px 0;
+      border-left: 4px solid #b7848f;
+    }
+
+    .info-box strong {
+      color: #5c4048;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 28px;
+      background: #5c4048;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 999px;
+      font-weight: 800;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .btn:hover {
+      background: #8d3f4d;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(92, 64, 72, 0.2);
+    }
+
+    .status-list {
+      text-align: left;
+      background: #f8dfe6;
+      padding: 20px;
+      border-radius: 16px;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+
+    .status-list p {
+      margin: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="pending-container">
+    <div class="pending-icon">⏳</div>
+    <h1>Pago Pendiente</h1>
+    <p>Tu pago está siendo procesado. Por favor, sé paciente.</p>
+
+    <div class="info-box">
+      <strong>¿Qué significa esto?</strong>
+      <p>Tu transacción fue enviada a Mercado Pago pero aún está siendo verificada. Esto puede tomar unas horas.</p>
+    </div>
+
+    <div class="status-list">
+      <p>📌 <strong>Estado actual:</strong> En revisión</p>
+      <p>📧 Recibirás un email cuando el pago sea confirmado</p>
+      <p>📱 También puedes contactarnos por WhatsApp para consultar</p>
+      <p>✓ Tu carrito ha sido registrado y guardado</p>
+    </div>
+
+    <button class="btn" onclick="window.location.href='index.html'">Volver a la tienda</button>
+
+    <p style="color: #b7848f; font-size: 14px; margin-top: 30px;">¿Dudas? Escríbenos por WhatsApp</p>
+  </div>
+</body>
+</html>

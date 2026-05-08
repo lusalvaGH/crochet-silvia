@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dulce Punto Crochet</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Header principal con navegaión, logo, menú móvil y botón de carrito -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a class="brand" href="#">
+        <span>Crochet Silvia</span>
+        <small>Crochet</small>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="nav-menu">
+        <a href="#">Inicio</a>
+        <div class="nav-dropdown">
+          <button class="products-menu-button" type="button" aria-expanded="false">
+            Productos
+          </button>
+          <div class="products-menu">
+            <a href="#productos" data-category-link="todos">Todos</a>
+            <a href="#productos" data-category-link="llaveros">Llaveros</a>
+            <a href="#productos" data-category-link="personalizados">Muñecos personalizados</a>
+            <a href="#productos" data-category-link="fantasia">Fantasía</a>
+            <a href="#productos" data-category-link="otros">Otros</a>
+          </div>
+        </div>
+        <button class="auth-open" type="button">Ingresar</button>
+      </div>
+
+      <span class="user-badge" hidden></span>
+
+      <button class="cart-button" type="button" aria-label="Ver carrito">
+        <span class="cart-icon" aria-hidden="true"></span>
+        <span class="cart-count">0</span>
+      </button>
+    </nav>
+
+    <div class="hero">
+      <h1>Muñecos crochet hechos a mano</h1>
+      <p>de todo un poco</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sección principal de productos con filtros y lista de artículos -->
+    <section class="products-section" id="productos" aria-labelledby="products-title">
+      <div class="products-top">
+        <div class="section-heading">
+          <span>Nueva colección</span>
+          <h2 id="products-title">Productos destacados</h2>
+        </div>
+
+        <div class="products-filter-box" aria-label="Categorias de productos">
+          <button class="products-filter-toggle" type="button" aria-expanded="false">
+            Productos
+          </button>
+
+          <div class="products-filter-panel">
+            <button type="button" data-filter-category="todos">Todos</button>
+            <button type="button" data-filter-category="llaveros">Llaveros</button>
+            <button type="button" data-filter-category="personalizados">Muñecos personalizados</button>
+            <button type="button" data-filter-category="fantasia">Fantasía</button>
+            <button type="button" data-filter-category="otros">Otros</button>
+          </div>
+        </div>
+
+        <div class="sort-filter-box" aria-label="Filtros de orden">
+          <button class="sort-filter-toggle" type="button" aria-expanded="false">
+            Filtro
+          </button>
+
+          <div class="sort-filter-panel">
+            <label>
+              Tamaño
+              <select id="size-filter">
+                <option value="todos">Todos</option>
+                <option value="chico">Chico</option>
+                <option value="mediano">Mediano</option>
+                <option value="grande">Grande</option>
+              </select>
+            </label>
+
+            <label>
+              Precio
+              <select id="price-sort">
+                <option value="default">Destacados</option>
+                <option value="asc">Menor a mayor</option>
+                <option value="desc">Mayor a menor</option>
+              </select>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="products-grid">
+        <article class="product-card" data-category="otros" data-size="mediano" data-price="8500">
+          <img src="https://images.unsplash.com/photo-1615486364462-ef6363adbc18?auto=format&fit=crop&w=800&q=80" alt="Conejito tejido al crochet">
+          <div class="product-info">
+            <h3>Conejito Luna</h3>
+            <p class="product-detail">Amigurumi mediano</p>
+            <p class="price">$8.500</p>
+            <button type="button" class="add-to-cart" data-product="Conejito Luna">Agregar al carrito</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="otros" data-size="chico" data-price="6900">
+          <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?auto=format&fit=crop&w=800&q=80" alt="Bolso tejido de color claro">
+          <div class="product-info">
+            <h3>Osito Miel</h3>
+            <p class="product-detail">Muñeco chico</p>
+            <p class="price">$6.900</p>
+            <button type="button" class="add-to-cart" data-product="Osito Miel">Agregar al carrito</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="llaveros" data-size="chico" data-price="4500">
+          <img src="https://images.unsplash.com/photo-1590316519564-ebeeca222a95?auto=format&fit=crop&w=800&q=80" alt="Manta tejida en tonos suaves">
+          <div class="product-info">
+            <h3>Pollito Sol</h3>
+            <p class="product-detail">Llavero crochet</p>
+            <p class="price">$4.500</p>
+            <button type="button" class="add-to-cart" data-product="Pollito Sol">Agregar al carrito</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="otros" data-size="grande" data-price="10200">
+          <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=800&q=80" alt="Gorro tejido al crochet">
+          <div class="product-info">
+            <h3>Zorrito Naranja</h3>
+            <p class="product-detail">Amigurumi grande</p>
+            <p class="price">$10.200</p>
+            <button type="button" class="add-to-cart" data-product="Zorrito Naranja">Agregar al carrito</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="fantasia" data-size="mediano" data-price="9300">
+          <img src="https://images.unsplash.com/photo-1615486363879-29605ad55a0f?auto=format&fit=crop&w=800&q=80" alt="Muñeco tejido de fantasia">
+          <div class="product-info">
+            <h3>Dragón Menta</h3>
+            <p class="product-detail">Fantasía mediano</p>
+            <p class="price">$9.300</p>
+            <button type="button" class="add-to-cart" data-product="Dragón Menta">Agregar al carrito</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="personalizados" data-size="grande" data-price="12800">
+          <img src="https://images.unsplash.com/photo-1618354691792-d1d42acfd860?auto=format&fit=crop&w=800&q=80" alt="Muñeco crochet personalizado">
+          <div class="product-info">
+            <h3>Pedido Especial</h3>
+            <p class="product-detail">Personalizado grande</p>
+            <p class="price">$12.800</p>
+            <button type="button" class="add-to-cart" data-product="Pedido Especial">Agregar al carrito</button>
+          </div>
+        </article>
+        <article class="product-card" data-category="otros" data-size="mediano" data-price="100">
+          <img src="https://images.unsplash.com/photo-1615486364462-ef6363adbc18?auto=format&fit=crop&w=800&q=80" alt="medias de pobre">
+          <div class="product-info">
+            <h3>medias de pobre</h3>
+            <p class="product-detail">medias de pobre</p>
+            <p class="price">$100</p>
+            <button type="button" class="add-to-cart" data-product="medias de pobre">Agregar al carrito</button>
+          </div>
+        </article>
+                <article class="product-card" data-category="otros" data-size="mediano" data-price="8500">
+          <img src="https://images.unsplash.com/photo-1615486364462-ef6363adbc18?auto=format&fit=crop&w=800&q=80" alt="medias de clase media">
+          <div class="product-info">
+            <h3>medias de clase media</h3>
+            <p class="product-detail">medias de clase media</p>
+            <p class="price">$8.500</p>
+            <button type="button" class="add-to-cart" data-product="medias de clase media">Agregar al carrito</button>
+          </div>
+        </article>
+                <article class="product-card" data-category="otros" data-size="mediano" data-price="100500">
+          <img src="https://images.unsplash.com/photo-1615486364462-ef6363adbc18?auto=format&fit=crop&w=800&q=80" alt="medias de rico">
+          <div class="product-info">
+            <h3>medias de rico</h3>
+            <p class="product-detail">medias de rico</p>
+            <p class="price">$100.500</p>
+            <button type="button" class="add-to-cart" data-product="medias de rico">Agregar al carrito</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-message" hidden>No hay productos para esos filtros.</p>
+    </section>
+  </main>
+
+  <!-- Pie de página con medios de pago y datos de contacto -->
+  <footer class="site-footer">
+    <img src="img/medios-de-pago.jpg" alt="Medios de pago" class="footer-full-image">
+    <div class="footer-contact">
+      <span>Contacto</span>
+      <h2>Hablemos</h2>
+      <p>Dejá tu consulta o elegí tu canal de contacto favorito</p>
+      <div class="footer-contact-list">
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <a href="mailto:silviacrochet@gmail.com">silviacrochet@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Teléfono</span>
+          <a href="tel:1111">+54 11 1111</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Instagram</span>
+          <a href="https://instagram.com/silviacrochet" target="_blank" rel="noreferrer">@silviacrochet</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">WhatsApp</span>
+          <a href="https://wa.me/1111" target="_blank" rel="noreferrer">Enviar mensaje</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cart-panel" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <span>Tu compra</span>
+        <h2>Carrito</h2>
+      </div>
+      <div class="cart-header-actions">
+        <button class="clear-cart" type="button" aria-label="Vaciar carrito">
+          <span class="trash-icon" aria-hidden="true"></span>
+        </button>
+        <button class="close-cart" type="button" aria-label="Cerrar carrito">Cerrar</button>
+      </div>
+    </div>
+
+    <div class="cart-items"></div>
+
+    <p class="cart-empty">Todavía no agregaste productos.</p>
+
+    <div class="cart-summary">
+      <div class="cart-summary-row">
+        <span>Cantidad</span>
+        <strong class="cart-total-items">0 productos</strong>
+      </div>
+      <div class="cart-summary-row total-row">
+        <span>Total</span>
+        <strong class="cart-total-price">$0</strong>
+      </div>
+      <button class="checkout-button" type="button">Finalizar compra</button>
+    </div>
+  </aside>
+
+  <div class="cart-overlay" hidden></div>
+
+  <section class="auth-modal" aria-label="Acceso de usuario" aria-hidden="true">
+    <div class="auth-card">
+      <button class="auth-close" type="button" aria-label="Cerrar acceso">Cerrar</button>
+
+      <div class="auth-heading">
+        <span>Cuenta</span>
+        <h2>Entrá a Crochet Silvia</h2>
+        <p>Usá el usuario de prueba o registrá uno nuevo para simular una compra.</p>
+      </div>
+
+      <div class="auth-tabs" role="tablist" aria-label="Opciones de cuenta">
+        <button class="auth-tab active" type="button" data-auth-tab="login">Login</button>
+        <button class="auth-tab" type="button" data-auth-tab="register">Register</button>
+      </div>
+
+      <form class="auth-form active" id="login-form" novalidate>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="silvia@crochet.com">
+        </label>
+
+        <label>
+          Contraseña
+          <input type="password" name="password" placeholder="123456">
+        </label>
+
+        <p class="auth-error" hidden></p>
+        <button class="auth-submit" type="submit">Ingresar</button>
+      </form>
+
+      <form class="auth-form" id="register-form" novalidate>
+        <label>
+          Nombre
+          <input type="text" name="name" placeholder="Tu nombre">
+        </label>
+
+        <label>
+          Email
+          <input type="email" name="email" placeholder="tu@email.com">
+        </label>
+
+        <label>
+          Contraseña
+          <input type="password" name="password" placeholder="Mínimo 6 caracteres">
+        </label>
+
+        <p class="auth-error" hidden></p>
+        <button class="auth-submit" type="submit">Crear cuenta</button>
+      </form>
+    </div>
+  </section>
+
+  <div class="auth-overlay" hidden></div>
+
+  <a class="whatsapp-button" href="https://wa.me/1111" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <span>WA</span>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
